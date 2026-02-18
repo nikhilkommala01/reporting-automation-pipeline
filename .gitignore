@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project outputs
+logs/
+reports/
+*.xlsx
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+.env
